@@ -14,3 +14,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 6 | 2026-12-05 | Kamal Khatwani (via Claude) | Work (99%) on #4: Activity log also records the browser tab, window and Claude session | 792 | provisional | https://github.com/topc-social/timey-tasks/issues/4 |
 | 7 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #6: Monthly job makes client invoices, CSVs and an email draft | 40 | provisional | https://github.com/topc-social/timey-tasks/issues/6 |
 | 8 | 2026-12-05 | Kamal Khatwani (via Claude) | Work (99%) on #6: Monthly job makes client invoices, CSVs and an email draft | 3,960 | provisional | https://github.com/topc-social/timey-tasks/issues/6 |
+| 9 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #5: Nightly job proposes cuts to runaway timers and adds missing entries | 40 | provisional | https://github.com/topc-social/timey-tasks/issues/5 |
+| 10 | 2026-12-05 | Kamal Khatwani (via Claude) | Work (99%) on #5: Nightly job proposes cuts to runaway timers and adds missing entries | 3,960 | provisional | https://github.com/topc-social/timey-tasks/issues/5 |
