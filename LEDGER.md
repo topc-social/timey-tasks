@@ -22,3 +22,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 14 | 2026-12-21 | Kamal Khatwani (via Claude) | Work (99%) on #14: A small menu-bar app of our own replaces Toggl Desktop: plan it with Kamal and show a mock | 1,782 | provisional | https://github.com/topc-social/timey-tasks/issues/14 |
 | 15 | 2026-12-29 | Kamal Khatwani | Idea (1%) for #7: Hourly: split the running 'Claude will figure out' timer by project | 27 | provisional | https://github.com/topc-social/timey-tasks/issues/7 |
 | 16 | 2026-12-29 | Kamal Khatwani (via Claude) | Work (99%) on #7: Hourly: split the running 'Claude will figure out' timer by project | 2,673 | provisional | https://github.com/topc-social/timey-tasks/issues/7 |
+| 17 | 2026-12-29 | Kamal Khatwani | Idea (1%) for #8: Record the whole working day by project, even when no timer is on | 27 | provisional | https://github.com/topc-social/timey-tasks/issues/8 |
+| 18 | 2026-12-29 | Kamal Khatwani (via Claude) | Work (99%) on #8: Record the whole working day by project, even when no timer is on | 2,673 | provisional | https://github.com/topc-social/timey-tasks/issues/8 |
